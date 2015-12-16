@@ -1,5 +1,4 @@
 主要进行项目、业务知识、技术的一些分享!
 
-EOS Platfrom 6.6产品安装指南：
-http://pan.baidu.com/s/1gdd2K1t
-
+EOS Platfrom 6.6产品安装指南：http://pan.baidu.com/s/1gdd2K1t
+EOS Platfrom 6.6安装文件（开发、服务器［windows、AIX、Linux］安装源文件）：http://pan.baidu.com/s/1AiaQy
