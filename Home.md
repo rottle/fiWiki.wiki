@@ -8,5 +8,5 @@ EOS Platform 6.2 Websphere 6.1 集群手工安装手 册.pdf:http://pan.baidu.co
 <br /><br />
 EOS Platfrom 6.6产品安装指南：http://pan.baidu.com/s/1gdd2K1t
 <br />
-EOS Platfrom 6.6安装文件（开发、服务器［windows、AIX、Linux］安装源文件）：http://pan.baidu.com/s/1AiaQy
+EOS Platfrom 6.6安装介质：http://pan.baidu.com/s/1AiaQy
 <br />
