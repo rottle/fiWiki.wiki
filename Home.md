@@ -12,5 +12,5 @@ EOS Platfrom 6.6安装介质：http://pan.baidu.com/s/1AiaQy
 <br />
 <br />
 JDK 7:jdk-7u67-linux-x64安装介质：链接：http://pan.baidu.com/s/1i49UZzv 密码：hpq8
-JDK 6:jdk-6u45-linux-x64这半介质：链接：http://pan.baidu.com/s/1qYSTSFq
+JDK 6:jdk-6u45-linux-x64安装介质：链接：http://pan.baidu.com/s/1qYSTSFq
 <br />
