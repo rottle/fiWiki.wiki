@@ -22,6 +22,7 @@ Platform 6.5 - Platform 6.6升级指南：https://pan.baidu.com/s/1ctfnyQ
 <br />
 EOS Platform 6.6 数据库升级脚本：https://pan.baidu.com/s/1bpnD75d
 <br />
+<br />
 JDK 7:jdk-7u67-linux-x64安装介质：链接：http://pan.baidu.com/s/1i49UZzv 密码：hpq8
 <br />
 JDK 6:jdk-6u45-linux-x64安装介质：链接：http://pan.baidu.com/s/1qYSTSFq
